@@ -1,0 +1,18 @@
+Eleazar 3
+Copyright 2026 HelixTT
+https://github.com/HelixTT/eleazar-3-qwen4-35b
+
+Created by HelixTT, with Claude (Anthropic), Codex (OpenAI) and DeepSeek
+(the fetching assistant).
+
+If you share Eleazar 3 or anything built from it, the Apache License 2.0,
+section 4, requires you to keep this credit.
+
+This product includes work by others:
+- Qwen4-35B-A3B by Alibaba Cloud (Apache License 2.0)
+- Qwen4-35B-A3B-GSQ-RCO-GGUF by ISTA-DASLab (Apache License 2.0).
+  eleazar-3.gguf is a modified file: a mix of their IQ2_S and Q3_K builds.
+- llama.cpp by the ggml authors (MIT, see LICENSE-llama.cpp.txt), including
+  llama.cpp pull requests #34984 by am17an and #35202 by 0cc4m
+- Kernels and the short word list by sigmaSd (MIT),
+  https://github.com/sigmaSd/llama.cpp
