@@ -92,6 +92,8 @@ cmake -B build -G "Visual Studio 17 2022" -A x64 -DGGML_VULKAN=ON -DLLAMA_BUILD_
 cmake --build build --config Release --target llama-server
 ```
 
+The numbers above come from our own build of this patch. With the steps here we checked that it builds, starts and answers correctly, but did not measure its speed again.
+
 **2. Get the model.** Download the 8 parts from the [release](../../releases/latest) into one folder and join them:
 
 ```powershell
